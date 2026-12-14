@@ -60,7 +60,7 @@ Before all this, I was in financial operations (State Street) doing portfolio re
 
 ## If you want to chat
 
-📧 abhilashk.isme1517@gmail.com  
+📧 abhilashk.k.panda@gmail.com  
 🔗 [linkedin](https://www.linkedin.com/in/abhilash-k-panda)  
 🌐 [portfolio](https://abhilashpanda04.github.io/Portfolio_site/)
 
